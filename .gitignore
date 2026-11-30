@@ -1,0 +1,19 @@
+# STM32CubeIDE build outputs
+**/Debug/
+**/Release/
+
+# Compiled files
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+
+# Temporary files
+*.tmp
+*.bak
+
+# Eclipse workspace metadata
+.metadata/
