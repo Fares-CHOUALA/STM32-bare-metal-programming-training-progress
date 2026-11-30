@@ -55,7 +55,7 @@ void UART2_RXTX_init (void) {
 	//3 Set PA3 to alternate function mode
 	GPIOA->MODER |= (1U<<7);
 	GPIOA->MODER &=~ (1U<<6);
-	//3-1 Set PA3 alternate function to USART_TX (AF7)
+	//3-1 Set PA3 alternate function to USART_RX (AF7)
 	GPIOA->AFR[0] |=0x00007000;
 	GPIOA->AFR[0] &=~ (1U<<15);
 
