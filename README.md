@@ -28,18 +28,17 @@ The goal is to understand how STM32 peripherals work at register level, configur
 
 ### UART
 
-| Project | Description |
-|---|---|
+| **Project** | **Description** |
+| --- | --- |
 | `5_UART_TX` | UART data transmission |
-| `6_UART_Printf` | Formatted output using `printf` over UART |
-| `7_UART_Modular` | Modular UART driver implementation |
-| `8_UART_RX` | UART data reception |
+| `6_UART_Modular` | Modular UART driver implementation |
+| `7_UART_RX` | UART data reception |
 
 ### ADC
 
-| Project | Description |
-|---|---|
-| `9_ADC_single_conversion_once` | Triggering a single ADC conversion at startup |
+| **Project** | **Description** |
+| --- | --- |
+| `8_ADC_single_conversion_once` | Triggering a single ADC conversion at startup |
 | `9_ADC_single_conversion_repeated` | Repeatedly triggering single ADC conversions inside the main loop |
 | `10_ADC_continuous_conversion` | ADC continuous conversion mode |
 
