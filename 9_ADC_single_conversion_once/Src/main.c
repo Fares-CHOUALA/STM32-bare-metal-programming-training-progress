@@ -10,9 +10,9 @@ int main(void) {
 
 	UART2_TX_init();
 	PA1_ADC1_init ();
-
+	Start_Conversion();
 	while(1) {
-		Start_Conversion();
+
 		Sensor_Value = ADC_Read ();
 		printf("Sensor value is : %d \n\r", (int)Sensor_Value );
 
